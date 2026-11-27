@@ -109,7 +109,7 @@ The standard Teams message envelope with the card inside. The first body element
 
 ## Part 2: The package
 
-One package: [`sql/02_teams_notify_pkg.sql`](sql/02_teams_notify_pkg.sql). Paste your webhook link into `c_flow_url` before you run it in SQL Workshop.
+One package: [`sql/01_teams_notify_pkg.sql`](sql/01_teams_notify_pkg.sql). Paste your webhook link into `c_flow_url` before you run it in SQL Workshop.
 
 | Procedure | Use it for |
 |---|---|
